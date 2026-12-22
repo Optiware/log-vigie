@@ -1,0 +1,367 @@
+Dec  3 00:05:53 srv-web-01 sshd[5978]: Accepted publickey for claire from 192.0.2.11 port 49086 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 00:10:36 srv-web-01 sshd[6808]: Failed password for oracle from 203.0.113.28 port 57442 ssh2
+Dec  3 00:17:06 srv-web-01 sshd[2746]: Accepted publickey for david from 192.0.2.11 port 40763 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 00:19:11 srv-web-01 sshd[3615]: Accepted publickey for david from 192.0.2.25 port 44105 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 00:30:04 srv-web-01 sshd[2876]: Accepted publickey for deploy from 192.0.2.25 port 60185 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 00:42:40 srv-web-01 sshd[5312]: Failed password for oracle from 203.0.113.15 port 37261 ssh2
+Dec  3 01:04:12 srv-web-01 sshd[2375]: Accepted publickey for david from 192.0.2.11 port 50128 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 01:08:24 srv-web-01 sshd[7371]: Accepted publickey for claire from 2001:db8::10 port 58729 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 01:32:56 srv-web-01 sshd[1508]: Accepted publickey for bob from 192.0.2.11 port 35667 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 01:44:25 srv-web-01 sshd[7713]: Failed password for www-data from 203.0.113.13 port 39572 ssh2
+Dec  3 01:55:58 srv-web-01 sshd[2512]: Accepted publickey for david from 192.0.2.25 port 36444 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 02:03:24 srv-web-01 sshd[7100]: Failed password for www-data from 203.0.113.22 port 41854 ssh2
+Dec  3 02:12:45 srv-web-01 sshd[9883]: Accepted publickey for alice from 192.0.2.25 port 36873 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 02:24:52 srv-web-01 sshd[6539]: Accepted publickey for alice from 192.0.2.11 port 54282 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 02:39:47 srv-web-01 sshd[9423]: Accepted publickey for bob from 192.0.2.25 port 56921 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 02:40:05 srv-web-01 sshd[1964]: Failed password for bob from 192.0.2.10 port 36029 ssh2
+Dec  3 02:40:58 srv-web-01 sshd[3803]: Accepted publickey for deploy from 192.0.2.11 port 40354 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 02:46:50 srv-web-01 sshd[8644]: Failed password for ubuntu from 203.0.113.13 port 34888 ssh2
+Dec  3 02:57:02 srv-web-01 sshd[2403]: Accepted publickey for david from 192.0.2.10 port 59923 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 03:00:00 srv-web-01 sshd[4044]: Failed password for alice from 192.0.2.10 port 57125 ssh2
+Dec  3 03:01:01 srv-web-01 sshd[3267]: Accepted publickey for bob from 192.0.2.11 port 47551 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 03:14:00 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40000
+Dec  3 03:14:01 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40000 ssh2
+Dec  3 03:14:04 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40001 ssh2
+Dec  3 03:14:08 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40002 ssh2
+Dec  3 03:14:12 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40003
+Dec  3 03:14:13 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40003 ssh2
+Dec  3 03:14:16 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40004 ssh2
+Dec  3 03:14:19 srv-web-01 sshd[8147]: Failed password for git from 203.0.113.27 port 37990 ssh2
+Dec  3 03:14:20 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40005 ssh2
+Dec  3 03:14:24 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40006
+Dec  3 03:14:25 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40006 ssh2
+Dec  3 03:14:28 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40007 ssh2
+Dec  3 03:14:32 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40008 ssh2
+Dec  3 03:14:36 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40009
+Dec  3 03:14:37 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40009 ssh2
+Dec  3 03:14:40 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40010 ssh2
+Dec  3 03:14:44 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40011 ssh2
+Dec  3 03:14:48 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40012
+Dec  3 03:14:49 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40012 ssh2
+Dec  3 03:14:52 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40013 ssh2
+Dec  3 03:14:56 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40014 ssh2
+Dec  3 03:15:00 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40015
+Dec  3 03:15:01 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40015 ssh2
+Dec  3 03:15:04 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40016 ssh2
+Dec  3 03:15:08 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40017 ssh2
+Dec  3 03:15:12 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40018
+Dec  3 03:15:13 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40018 ssh2
+Dec  3 03:15:16 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40019 ssh2
+Dec  3 03:15:20 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40020 ssh2
+Dec  3 03:15:24 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40021
+Dec  3 03:15:25 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40021 ssh2
+Dec  3 03:15:28 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40022 ssh2
+Dec  3 03:15:32 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40023 ssh2
+Dec  3 03:15:36 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40024
+Dec  3 03:15:37 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40024 ssh2
+Dec  3 03:15:40 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40025 ssh2
+Dec  3 03:15:44 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40026 ssh2
+Dec  3 03:15:48 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40027
+Dec  3 03:15:49 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40027 ssh2
+Dec  3 03:15:52 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40028 ssh2
+Dec  3 03:15:56 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40029 ssh2
+Dec  3 03:16:00 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40030
+Dec  3 03:16:01 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40030 ssh2
+Dec  3 03:16:04 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40031 ssh2
+Dec  3 03:16:08 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40032 ssh2
+Dec  3 03:16:12 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40033
+Dec  3 03:16:13 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40033 ssh2
+Dec  3 03:16:16 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40034 ssh2
+Dec  3 03:16:20 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40035 ssh2
+Dec  3 03:16:24 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40036
+Dec  3 03:16:25 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40036 ssh2
+Dec  3 03:16:28 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40037 ssh2
+Dec  3 03:16:32 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40038 ssh2
+Dec  3 03:16:36 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40039
+Dec  3 03:16:37 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40039 ssh2
+Dec  3 03:16:40 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40040 ssh2
+Dec  3 03:16:44 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40041 ssh2
+Dec  3 03:16:48 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40042
+Dec  3 03:16:49 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40042 ssh2
+Dec  3 03:16:52 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40043 ssh2
+Dec  3 03:16:56 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40044 ssh2
+Dec  3 03:17:00 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40045
+Dec  3 03:17:01 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40045 ssh2
+Dec  3 03:17:04 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40046 ssh2
+Dec  3 03:17:08 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40047 ssh2
+Dec  3 03:17:12 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40048
+Dec  3 03:17:13 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40048 ssh2
+Dec  3 03:17:16 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40049 ssh2
+Dec  3 03:17:20 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40050 ssh2
+Dec  3 03:17:24 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40051
+Dec  3 03:17:25 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40051 ssh2
+Dec  3 03:17:28 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40052 ssh2
+Dec  3 03:17:32 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40053 ssh2
+Dec  3 03:17:36 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40054
+Dec  3 03:17:37 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40054 ssh2
+Dec  3 03:17:40 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40055 ssh2
+Dec  3 03:17:44 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40056 ssh2
+Dec  3 03:17:48 srv-web-01 sshd[4120]: Invalid user admin from 198.51.100.42 port 40057
+Dec  3 03:17:49 srv-web-01 sshd[4120]: Failed password for invalid user admin from 198.51.100.42 port 40057 ssh2
+Dec  3 03:17:52 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40058 ssh2
+Dec  3 03:17:56 srv-web-01 sshd[4120]: Failed password for root from 198.51.100.42 port 40059 ssh2
+Dec  3 03:19:00 srv-web-01 sshd[4120]: message repeated 4 times: [ Failed password for root from 198.51.100.42 port 40999 ssh2 ]
+Dec  3 03:24:30 srv-web-01 sshd[2169]: Failed password for www-data from 203.0.113.24 port 49238 ssh2
+Dec  3 03:39:59 srv-web-01 sshd[1993]: Failed password for david from 192.0.2.25 port 61233 ssh2
+Dec  3 03:48:54 srv-web-01 sshd[9935]: Accepted publickey for alice from 2001:db8::10 port 36041 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 03:49:33 srv-web-01 sshd[6794]: Accepted publickey for deploy from 2001:db8::10 port 55337 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 04:01:08 srv-web-01 sshd[7267]: Accepted publickey for alice from 2001:db8::10 port 42288 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 04:04:31 srv-web-01 sshd[3504]: Accepted publickey for bob from 2001:db8::10 port 54543 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 04:08:12 srv-web-01 sshd[1409]: Accepted publickey for claire from 192.0.2.11 port 42314 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 04:08:41 srv-web-01 sshd[5808]: Accepted publickey for david from 192.0.2.11 port 49867 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 04:12:51 srv-web-01 sshd[8816]: Failed password for root from 203.0.113.39 port 51224 ssh2
+Dec  3 04:15:12 srv-web-01 sshd[3683]: Accepted publickey for claire from 192.0.2.10 port 53962 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 04:29:26 srv-web-01 sshd[1672]: Accepted publickey for claire from 2001:db8::10 port 56676 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 04:39:43 srv-web-01 sshd[3103]: Accepted publickey for david from 192.0.2.11 port 43685 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 04:40:51 srv-web-01 sshd[2100]: Failed password for root from 203.0.113.41 port 58597 ssh2
+Dec  3 04:50:46 srv-web-01 sshd[5291]: Accepted publickey for bob from 2001:db8::10 port 53077 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 05:30:28 srv-web-01 sshd[2488]: Failed password for ubuntu from 203.0.113.27 port 32339 ssh2
+Dec  3 05:41:21 srv-web-01 sshd[7778]: Failed password for oracle from 203.0.113.41 port 46674 ssh2
+Dec  3 05:46:57 srv-web-01 sshd[7647]: Failed password for git from 203.0.113.10 port 44762 ssh2
+Dec  3 05:48:05 srv-web-01 sshd[2614]: Failed password for ubuntu from 203.0.113.25 port 48087 ssh2
+Dec  3 06:07:27 srv-web-01 sshd[8752]: Failed password for www-data from 203.0.113.29 port 54541 ssh2
+Dec  3 06:49:27 srv-web-01 sshd[5966]: Failed password for ubuntu from 203.0.113.22 port 54202 ssh2
+Dec  3 07:00:14 srv-web-01 sshd[5173]: Accepted publickey for alice from 2001:db8::10 port 35055 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 07:05:42 srv-web-01 sshd[6389]: Failed password for root from 203.0.113.30 port 54342 ssh2
+Dec  3 07:06:53 srv-web-01 sshd[7528]: Failed password for claire from 192.0.2.25 port 37274 ssh2
+Dec  3 07:09:03 srv-web-01 sshd[3469]: Failed password for ubuntu from 203.0.113.28 port 41825 ssh2
+Dec  3 07:17:08 srv-web-01 sshd[3841]: Failed password for root from 203.0.113.37 port 47844 ssh2
+Dec  3 07:20:00 srv-web-01 sshd[3414]: Failed password for alice from 192.0.2.10 port 43023 ssh2
+Dec  3 07:38:55 srv-web-01 sshd[2665]: Failed password for oracle from 203.0.113.23 port 51640 ssh2
+Dec  3 07:40:00 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51000 ssh2
+Dec  3 07:40:06 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51001 ssh2
+Dec  3 07:40:12 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51002 ssh2
+Dec  3 07:40:18 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51003 ssh2
+Dec  3 07:40:24 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51004 ssh2
+Dec  3 07:40:30 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51005 ssh2
+Dec  3 07:40:36 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51006 ssh2
+Dec  3 07:40:42 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51007 ssh2
+Dec  3 07:40:48 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51008 ssh2
+Dec  3 07:40:54 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51009 ssh2
+Dec  3 07:41:00 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51010 ssh2
+Dec  3 07:41:06 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51011 ssh2
+Dec  3 07:41:12 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51012 ssh2
+Dec  3 07:41:18 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51013 ssh2
+Dec  3 07:41:24 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51014 ssh2
+Dec  3 07:41:30 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51015 ssh2
+Dec  3 07:41:36 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51016 ssh2
+Dec  3 07:41:42 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51017 ssh2
+Dec  3 07:41:48 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51018 ssh2
+Dec  3 07:41:54 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51019 ssh2
+Dec  3 07:42:00 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51020 ssh2
+Dec  3 07:42:06 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51021 ssh2
+Dec  3 07:42:12 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51022 ssh2
+Dec  3 07:42:18 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51023 ssh2
+Dec  3 07:42:24 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51024 ssh2
+Dec  3 07:42:30 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51025 ssh2
+Dec  3 07:42:36 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51026 ssh2
+Dec  3 07:42:42 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51027 ssh2
+Dec  3 07:42:48 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51028 ssh2
+Dec  3 07:42:54 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51029 ssh2
+Dec  3 07:43:00 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51030 ssh2
+Dec  3 07:43:06 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51031 ssh2
+Dec  3 07:43:12 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51032 ssh2
+Dec  3 07:43:18 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51033 ssh2
+Dec  3 07:43:24 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51034 ssh2
+Dec  3 07:43:30 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51035 ssh2
+Dec  3 07:43:36 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51036 ssh2
+Dec  3 07:43:42 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51037 ssh2
+Dec  3 07:43:48 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51038 ssh2
+Dec  3 07:43:54 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51039 ssh2
+Dec  3 07:44:00 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51040 ssh2
+Dec  3 07:44:06 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51041 ssh2
+Dec  3 07:44:12 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51042 ssh2
+Dec  3 07:44:18 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51043 ssh2
+Dec  3 07:44:24 srv-web-01 sshd[5210]: Failed password for root from 2001:db8:cafe::77 port 51044 ssh2
+Dec  3 07:52:23 srv-web-01 sshd[2052]: Accepted publickey for david from 2001:db8::10 port 45842 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 08:02:37 srv-web-01 sshd[4811]: Accepted publickey for deploy from 192.0.2.10 port 53390 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 08:04:06 srv-web-01 sshd[3266]: Accepted publickey for deploy from 2001:db8::10 port 37978 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 08:34:55 srv-web-01 sshd[8585]: Failed password for www-data from 203.0.113.26 port 51665 ssh2
+Dec  3 08:41:22 srv-web-01 sshd[3724]: Accepted publickey for david from 2001:db8::10 port 50773 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 08:42:09 srv-web-01 sshd[3662]: Accepted publickey for bob from 2001:db8::10 port 35812 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 08:46:06 srv-web-01 sshd[3068]: Failed password for david from 192.0.2.10 port 53480 ssh2
+Dec  3 08:47:45 srv-web-01 sshd[2112]: Failed password for oracle from 203.0.113.20 port 48049 ssh2
+Dec  3 08:49:59 srv-web-01 sshd[8495]: Failed password for git from 203.0.113.40 port 44685 ssh2
+Dec  3 08:52:15 srv-web-01 sshd[8210]: Failed password for git from 203.0.113.36 port 48192 ssh2
+Dec  3 08:56:30 srv-web-01 sshd[5876]: Failed password for www-data from 203.0.113.29 port 42092 ssh2
+Dec  3 09:08:11 srv-web-01 sshd[4139]: Accepted publickey for bob from 2001:db8::10 port 39593 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 09:16:22 srv-web-01 sshd[5311]: Failed password for root from 203.0.113.30 port 55314 ssh2
+Dec  3 09:29:22 srv-web-01 sshd[6883]: Failed password for oracle from 203.0.113.31 port 58846 ssh2
+Dec  3 09:33:19 srv-web-01 sshd[7211]: Accepted publickey for claire from 192.0.2.11 port 49899 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 09:40:22 srv-web-01 sshd[9201]: Accepted publickey for bob from 192.0.2.10 port 55489 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 09:44:20 srv-web-01 sshd[8454]: Failed password for claire from 2001:db8::10 port 57825 ssh2
+Dec  3 09:44:55 srv-web-01 sshd[1626]: Accepted publickey for alice from 2001:db8::10 port 46327 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 09:53:45 srv-web-01 sshd[6251]: Failed password for ubuntu from 203.0.113.12 port 45417 ssh2
+Dec  3 09:54:42 srv-web-01 sshd[4598]: Accepted publickey for claire from 192.0.2.10 port 42505 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 09:56:49 srv-web-01 sshd[2988]: Failed password for oracle from 203.0.113.29 port 37554 ssh2
+Dec  3 10:02:18 srv-web-01 sshd[3996]: Failed password for git from 203.0.113.36 port 45473 ssh2
+Dec  3 10:08:31 srv-web-01 sshd[2701]: Failed password for www-data from 203.0.113.10 port 36260 ssh2
+Dec  3 10:09:01 srv-web-01 sshd[2823]: Failed password for www-data from 203.0.113.43 port 39273 ssh2
+Dec  3 10:13:29 srv-web-01 sshd[8579]: Accepted publickey for bob from 192.0.2.10 port 49520 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 10:14:45 srv-web-01 sshd[6753]: Failed password for deploy from 2001:db8::10 port 57266 ssh2
+Dec  3 10:29:10 srv-web-01 sshd[4841]: Failed password for claire from 192.0.2.25 port 45476 ssh2
+Dec  3 10:34:22 srv-web-01 sshd[7631]: Failed password for git from 203.0.113.28 port 32332 ssh2
+Dec  3 10:37:10 srv-web-01 sshd[2307]: Accepted publickey for bob from 192.0.2.10 port 47455 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 10:59:00 srv-web-01 sshd[2697]: Failed password for bob from 192.0.2.25 port 38782 ssh2
+Dec  3 11:00:21 srv-web-01 sshd[8491]: Accepted publickey for claire from 192.0.2.10 port 35305 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 11:05:18 srv-web-01 sshd[4247]: Failed password for www-data from 203.0.113.10 port 34147 ssh2
+Dec  3 11:09:17 srv-web-01 sshd[6423]: Failed password for oracle from 203.0.113.35 port 46399 ssh2
+Dec  3 11:18:24 srv-web-01 sshd[6974]: Accepted publickey for alice from 192.0.2.25 port 41883 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 11:20:00 srv-web-01 sshd[6300]: Failed password for alice from 203.0.113.88 port 45000 ssh2
+Dec  3 11:20:09 srv-web-01 sshd[6300]: Failed password for bob from 203.0.113.88 port 45001 ssh2
+Dec  3 11:20:18 srv-web-01 sshd[6300]: Failed password for claire from 203.0.113.88 port 45002 ssh2
+Dec  3 11:20:27 srv-web-01 sshd[6300]: Failed password for david from 203.0.113.88 port 45003 ssh2
+Dec  3 11:20:36 srv-web-01 sshd[6300]: Failed password for deploy from 203.0.113.88 port 45004 ssh2
+Dec  3 11:20:45 srv-web-01 sshd[6300]: Invalid user backup from 203.0.113.88 port 45005
+Dec  3 11:20:46 srv-web-01 sshd[6300]: Failed password for invalid user backup from 203.0.113.88 port 45005 ssh2
+Dec  3 11:20:54 srv-web-01 sshd[6300]: Invalid user postgres from 203.0.113.88 port 45006
+Dec  3 11:20:55 srv-web-01 sshd[6300]: Failed password for invalid user postgres from 203.0.113.88 port 45006 ssh2
+Dec  3 11:21:03 srv-web-01 sshd[6300]: Invalid user support from 203.0.113.88 port 45007
+Dec  3 11:21:04 srv-web-01 sshd[6300]: Failed password for invalid user support from 203.0.113.88 port 45007 ssh2
+Dec  3 11:21:12 srv-web-01 sshd[6300]: Invalid user test from 203.0.113.88 port 45008
+Dec  3 11:21:13 srv-web-01 sshd[6300]: Failed password for invalid user test from 203.0.113.88 port 45008 ssh2
+Dec  3 11:21:21 srv-web-01 sshd[6300]: Invalid user guest from 203.0.113.88 port 45009
+Dec  3 11:21:22 srv-web-01 sshd[6300]: Failed password for invalid user guest from 203.0.113.88 port 45009 ssh2
+Dec  3 11:21:30 srv-web-01 sshd[6300]: Invalid user dev from 203.0.113.88 port 45010
+Dec  3 11:21:31 srv-web-01 sshd[6300]: Failed password for invalid user dev from 203.0.113.88 port 45010 ssh2
+Dec  3 11:21:39 srv-web-01 sshd[6300]: Invalid user monitoring from 203.0.113.88 port 45011
+Dec  3 11:21:40 srv-web-01 sshd[6300]: Failed password for invalid user monitoring from 203.0.113.88 port 45011 ssh2
+Dec  3 11:21:48 srv-web-01 sshd[6300]: Failed password for alice from 203.0.113.88 port 45050 ssh2
+Dec  3 11:21:57 srv-web-01 sshd[6300]: Failed password for bob from 203.0.113.88 port 45051 ssh2
+Dec  3 11:22:06 srv-web-01 sshd[6300]: Failed password for claire from 203.0.113.88 port 45052 ssh2
+Dec  3 11:22:15 srv-web-01 sshd[6300]: Failed password for david from 203.0.113.88 port 45053 ssh2
+Dec  3 11:22:24 srv-web-01 sshd[6300]: Failed password for deploy from 203.0.113.88 port 45054 ssh2
+Dec  3 11:22:33 srv-web-01 sshd[6300]: Invalid user backup from 203.0.113.88 port 45055
+Dec  3 11:22:34 srv-web-01 sshd[6300]: Failed password for invalid user backup from 203.0.113.88 port 45055 ssh2
+Dec  3 11:22:42 srv-web-01 sshd[6300]: Invalid user postgres from 203.0.113.88 port 45056
+Dec  3 11:22:43 srv-web-01 sshd[6300]: Failed password for invalid user postgres from 203.0.113.88 port 45056 ssh2
+Dec  3 11:22:51 srv-web-01 sshd[6300]: Invalid user support from 203.0.113.88 port 45057
+Dec  3 11:22:52 srv-web-01 sshd[6300]: Failed password for invalid user support from 203.0.113.88 port 45057 ssh2
+Dec  3 11:23:00 srv-web-01 sshd[6300]: Invalid user test from 203.0.113.88 port 45058
+Dec  3 11:23:01 srv-web-01 sshd[6300]: Failed password for invalid user test from 203.0.113.88 port 45058 ssh2
+Dec  3 11:23:09 srv-web-01 sshd[6300]: Invalid user guest from 203.0.113.88 port 45059
+Dec  3 11:23:10 srv-web-01 sshd[6300]: Failed password for invalid user guest from 203.0.113.88 port 45059 ssh2
+Dec  3 11:23:18 srv-web-01 sshd[6300]: Invalid user dev from 203.0.113.88 port 45060
+Dec  3 11:23:19 srv-web-01 sshd[6300]: Failed password for invalid user dev from 203.0.113.88 port 45060 ssh2
+Dec  3 11:23:27 srv-web-01 sshd[6300]: Invalid user monitoring from 203.0.113.88 port 45061
+Dec  3 11:23:28 srv-web-01 sshd[6300]: Failed password for invalid user monitoring from 203.0.113.88 port 45061 ssh2
+Dec  3 11:26:28 srv-web-01 sshd[7149]: Accepted publickey for david from 192.0.2.11 port 37490 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 11:30:14 srv-web-01 sshd[8149]: Failed password for deploy from 192.0.2.10 port 47622 ssh2
+Dec  3 11:31:20 srv-web-01 sshd[4910]: Accepted publickey for claire from 2001:db8::10 port 39288 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 11:34:07 srv-web-01 sshd[7572]: Failed password for claire from 192.0.2.10 port 41913 ssh2
+Dec  3 11:55:00 srv-web-01 sshd[4906]: Failed password for git from 203.0.113.21 port 36950 ssh2
+Dec  3 12:05:28 srv-web-01 sshd[7427]: Failed password for git from 203.0.113.36 port 39444 ssh2
+Dec  3 12:06:19 srv-web-01 sshd[6143]: Accepted publickey for alice from 192.0.2.25 port 51617 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 12:10:40 srv-web-01 sshd[7745]: Accepted publickey for bob from 192.0.2.25 port 40216 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 12:13:07 srv-web-01 sshd[3317]: Failed password for root from 203.0.113.30 port 58106 ssh2
+Dec  3 12:20:18 srv-web-01 sshd[2674]: Accepted publickey for alice from 2001:db8::10 port 38169 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 12:29:17 srv-web-01 sshd[9059]: Failed password for root from 203.0.113.21 port 38273 ssh2
+Dec  3 12:34:02 srv-web-01 sshd[4335]: Failed password for claire from 2001:db8::10 port 43228 ssh2
+Dec  3 12:36:22 srv-web-01 sshd[5333]: Accepted publickey for alice from 2001:db8::10 port 52571 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 12:47:25 srv-web-01 sshd[2127]: Accepted publickey for bob from 192.0.2.25 port 44338 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 12:53:25 srv-web-01 sshd[5892]: Accepted publickey for david from 2001:db8::10 port 52636 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 13:15:00 srv-web-01 sshd[4150]: Accepted publickey for alice from 192.0.2.10 port 56668 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 13:17:56 srv-web-01 sshd[6038]: Failed password for bob from 192.0.2.10 port 42892 ssh2
+Dec  3 13:21:59 srv-web-01 sshd[3664]: Accepted publickey for claire from 192.0.2.25 port 41865 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 13:40:44 srv-web-01 sshd[8177]: Accepted publickey for deploy from 2001:db8::10 port 38965 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 13:51:55 srv-web-01 sshd[2291]: Accepted publickey for deploy from 192.0.2.25 port 55599 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 13:53:12 srv-web-01 sshd[5558]: Accepted publickey for david from 192.0.2.25 port 37683 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 13:58:39 srv-web-01 sshd[8668]: Failed password for deploy from 192.0.2.25 port 53128 ssh2
+Dec  3 14:03:48 srv-web-01 sshd[9099]: Accepted publickey for david from 192.0.2.11 port 39835 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 14:39:48 srv-web-01 sshd[4576]: Failed password for git from 203.0.113.12 port 32885 ssh2
+Dec  3 14:41:05 srv-web-01 sshd[1960]: Failed password for bob from 2001:db8::10 port 35070 ssh2
+Dec  3 14:47:03 srv-web-01 sshd[2964]: Accepted publickey for deploy from 192.0.2.11 port 53970 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 14:54:14 srv-web-01 sshd[4119]: Accepted publickey for alice from 192.0.2.10 port 56593 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 14:57:08 srv-web-01 sshd[6344]: Accepted publickey for david from 192.0.2.25 port 53166 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 15:11:27 srv-web-01 sshd[8721]: Failed password for www-data from 203.0.113.31 port 38754 ssh2
+Dec  3 15:13:16 srv-web-01 sshd[2020]: Failed password for bob from 2001:db8::10 port 47762 ssh2
+Dec  3 15:23:28 srv-web-01 sshd[7211]: Accepted publickey for bob from 192.0.2.25 port 48306 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 15:30:19 srv-web-01 sshd[7735]: Accepted publickey for david from 192.0.2.10 port 57064 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 15:48:46 srv-web-01 sshd[2211]: Failed password for www-data from 203.0.113.30 port 38204 ssh2
+Dec  3 16:11:03 srv-web-01 sshd[5570]: Failed password for ubuntu from 203.0.113.27 port 49180 ssh2
+Dec  3 16:12:08 srv-web-01 sshd[4501]: Failed password for www-data from 203.0.113.29 port 44051 ssh2
+Dec  3 16:42:51 srv-web-01 sshd[6910]: Failed password for git from 203.0.113.19 port 36245 ssh2
+Dec  3 16:47:22 srv-web-01 sshd[3340]: Accepted publickey for claire from 192.0.2.11 port 43081 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 16:49:18 srv-web-01 sshd[8011]: Failed password for git from 203.0.113.19 port 35771 ssh2
+Dec  3 16:50:32 srv-web-01 sshd[6728]: Accepted publickey for claire from 192.0.2.11 port 42304 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 17:00:01 srv-web-01 sshd[9702]: Failed password for deploy from 192.0.2.25 port 59748 ssh2
+Dec  3 17:00:10 srv-web-01 sshd[6049]: Failed password for oracle from 203.0.113.34 port 30940 ssh2
+Dec  3 17:00:52 srv-web-01 sshd[5198]: Accepted publickey for claire from 192.0.2.11 port 54853 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 17:06:01 srv-web-01 sshd[3091]: Accepted publickey for deploy from 192.0.2.10 port 47911 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 17:21:56 srv-web-01 sshd[8373]: Accepted publickey for claire from 192.0.2.11 port 55894 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 17:26:33 srv-web-01 sshd[9238]: Failed password for deploy from 192.0.2.11 port 36863 ssh2
+Dec  3 17:28:36 srv-web-01 sshd[6028]: Failed password for root from 203.0.113.17 port 43130 ssh2
+Dec  3 17:41:12 srv-web-01 sshd[7988]: Failed password for git from 203.0.113.39 port 57057 ssh2
+Dec  3 17:43:52 srv-web-01 sshd[6987]: Failed password for root from 203.0.113.17 port 50644 ssh2
+Dec  3 17:55:51 srv-web-01 sshd[7206]: Failed password for git from 203.0.113.16 port 41868 ssh2
+Dec  3 17:59:11 srv-web-01 sshd[5345]: Failed password for git from 203.0.113.15 port 41401 ssh2
+Dec  3 18:03:42 srv-web-01 sshd[2326]: Failed password for root from 203.0.113.38 port 49596 ssh2
+Dec  3 18:05:00 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55000 ssh2
+Dec  3 18:05:07 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55001 ssh2
+Dec  3 18:05:14 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55002 ssh2
+Dec  3 18:05:21 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55003 ssh2
+Dec  3 18:05:28 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55004 ssh2
+Dec  3 18:05:35 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55005 ssh2
+Dec  3 18:05:42 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55006 ssh2
+Dec  3 18:05:49 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55007 ssh2
+Dec  3 18:05:56 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55008 ssh2
+Dec  3 18:06:03 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55009 ssh2
+Dec  3 18:06:10 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55010 ssh2
+Dec  3 18:06:17 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55011 ssh2
+Dec  3 18:06:24 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55012 ssh2
+Dec  3 18:06:31 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55013 ssh2
+Dec  3 18:06:38 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55014 ssh2
+Dec  3 18:06:45 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55015 ssh2
+Dec  3 18:06:52 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55016 ssh2
+Dec  3 18:06:59 srv-web-01 sshd[7740]: Failed password for deploy from 198.51.100.99 port 55017 ssh2
+Dec  3 18:07:11 srv-web-01 sshd[7740]: Accepted password for deploy from 198.51.100.99 port 55100 ssh2
+Dec  3 18:12:00 srv-web-01 sudo: pam_unix(sudo:auth): authentication failure; logname=deploy uid=1004 euid=0 tty=/dev/pts/1 ruser=deploy rhost=  user=deploy
+Dec  3 18:12:20 srv-web-01 sudo: pam_unix(sudo:auth): authentication failure; logname=deploy uid=1004 euid=0 tty=/dev/pts/1 ruser=deploy rhost=  user=deploy
+Dec  3 18:12:40 srv-web-01 sudo: pam_unix(sudo:auth): authentication failure; logname=deploy uid=1004 euid=0 tty=/dev/pts/1 ruser=deploy rhost=  user=deploy
+Dec  3 18:13:00 srv-web-01 sudo: pam_unix(sudo:auth): authentication failure; logname=deploy uid=1004 euid=0 tty=/dev/pts/1 ruser=deploy rhost=  user=deploy
+Dec  3 18:13:58 srv-web-01 sshd[4187]: Failed password for root from 203.0.113.38 port 36670 ssh2
+Dec  3 18:30:17 srv-web-01 sshd[5441]: Failed password for root from 203.0.113.31 port 57838 ssh2
+Dec  3 18:34:00 srv-web-01 sshd[4258]: Accepted publickey for bob from 192.0.2.25 port 59985 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 18:35:16 srv-web-01 sshd[8329]: Failed password for root from 203.0.113.18 port 39052 ssh2
+Dec  3 18:41:40 srv-web-01 sshd[8752]: Accepted publickey for bob from 192.0.2.10 port 44299 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 18:49:09 srv-web-01 sshd[5385]: Failed password for www-data from 203.0.113.10 port 45138 ssh2
+Dec  3 18:56:29 srv-web-01 sshd[8611]: Accepted publickey for alice from 192.0.2.11 port 38976 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 19:03:47 srv-web-01 sshd[8939]: Accepted publickey for bob from 192.0.2.25 port 49413 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 19:04:46 srv-web-01 sshd[6408]: Failed password for www-data from 203.0.113.27 port 56483 ssh2
+Dec  3 19:23:34 srv-web-01 sshd[1009]: Accepted publickey for deploy from 192.0.2.25 port 51010 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 19:36:22 srv-web-01 sshd[6425]: Accepted publickey for alice from 192.0.2.10 port 43559 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 19:41:15 srv-web-01 sshd[4228]: Failed password for claire from 2001:db8::10 port 37292 ssh2
+Dec  3 19:42:24 srv-web-01 sshd[5304]: Accepted publickey for deploy from 2001:db8::10 port 54121 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 19:42:58 srv-web-01 sshd[3167]: Accepted publickey for deploy from 2001:db8::10 port 42962 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 19:43:22 srv-web-01 sshd[1853]: Accepted publickey for claire from 192.0.2.11 port 56303 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 19:51:40 srv-web-01 sshd[5956]: Accepted publickey for deploy from 192.0.2.10 port 56884 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 19:55:26 srv-web-01 sshd[7873]: Accepted publickey for bob from 2001:db8::10 port 54309 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 19:56:51 srv-web-01 sshd[1590]: Accepted publickey for claire from 192.0.2.11 port 49083 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 19:58:02 srv-web-01 sshd[4613]: Accepted publickey for david from 192.0.2.11 port 43943 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 20:04:47 srv-web-01 sshd[9215]: Failed password for oracle from 203.0.113.18 port 44356 ssh2
+Dec  3 20:07:12 srv-web-01 sshd[2604]: Failed password for alice from 192.0.2.10 port 38056 ssh2
+Dec  3 20:07:20 srv-web-01 sshd[5717]: Failed password for oracle from 203.0.113.31 port 53031 ssh2
+Dec  3 20:11:24 srv-web-01 sshd[8892]: Failed password for root from 203.0.113.36 port 37362 ssh2
+Dec  3 20:13:32 srv-web-01 sshd[3546]: Accepted publickey for claire from 192.0.2.25 port 54819 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 20:14:04 srv-web-01 sshd[8110]: Failed password for oracle from 203.0.113.43 port 43942 ssh2
+Dec  3 20:19:05 srv-web-01 sshd[8973]: Accepted publickey for bob from 192.0.2.11 port 44722 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 20:24:07 srv-web-01 sshd[8477]: Failed password for www-data from 203.0.113.36 port 49533 ssh2
+Dec  3 20:30:19 srv-web-01 sshd[1158]: Failed password for alice from 192.0.2.10 port 57643 ssh2
+Dec  3 20:34:32 srv-web-01 sshd[2970]: Failed password for root from 203.0.113.29 port 38132 ssh2
+Dec  3 20:34:52 srv-web-01 sshd[2638]: Accepted publickey for alice from 192.0.2.11 port 51576 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 20:44:01 srv-web-01 sshd[6155]: Failed password for bob from 2001:db8::10 port 47964 ssh2
+Dec  3 20:47:11 srv-web-01 sshd[2812]: Failed password for www-data from 203.0.113.13 port 54251 ssh2
+Dec  3 20:48:27 srv-web-01 sshd[5839]: Failed password for git from 203.0.113.28 port 34074 ssh2
+Dec  3 20:59:03 srv-web-01 sshd[5608]: Failed password for git from 203.0.113.28 port 45686 ssh2
+Dec  3 21:11:51 srv-web-01 sshd[6412]: Failed password for ubuntu from 203.0.113.41 port 44632 ssh2
+Dec  3 21:20:56 srv-web-01 sshd[1320]: Accepted publickey for deploy from 2001:db8::10 port 50629 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 21:39:16 srv-web-01 sshd[4011]: Failed password for oracle from 203.0.113.27 port 57908 ssh2
+Dec  3 21:42:12 srv-web-01 sshd[3896]: Failed password for oracle from 203.0.113.40 port 31069 ssh2
+Dec  3 22:10:07 srv-web-01 sshd[7932]: Accepted publickey for bob from 192.0.2.11 port 58361 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 22:10:16 srv-web-01 sshd[6279]: Accepted publickey for david from 2001:db8::10 port 49488 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 22:20:20 srv-web-01 sshd[2193]: Accepted publickey for david from 2001:db8::10 port 55636 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 22:23:21 srv-web-01 sshd[9270]: Accepted publickey for david from 2001:db8::10 port 40215 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 22:35:57 srv-web-01 sshd[5690]: Failed password for www-data from 203.0.113.24 port 42464 ssh2
+Dec  3 22:37:47 srv-web-01 sshd[6491]: Accepted publickey for alice from 192.0.2.11 port 57046 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 22:38:03 srv-web-01 sshd[2343]: Accepted publickey for david from 192.0.2.25 port 43544 ssh2: ED25519 SHA256:exempleCleFictive0123456789
+Dec  3 22:55:13 srv-web-01 sshd[4978]: Accepted publickey for alice from 192.0.2.25 port 57421 ssh2: ED25519 SHA256:exempleCleFictive0123456789

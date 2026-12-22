@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rapport log-vigie — exemples/auth.log</title>
+<style>
+:root {
+  --bg-base: #0b1120;
+  --bg-panel: #111827;
+  --bg-card: #1f2937;
+  --cyan-glow: #06b6d4;
+  --magenta: #ec4899;
+  --yellow: #eab308;
+  --green: #10b981;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --border: rgba(255, 255, 255, 0.05);
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg-base);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+}
+.conteneur {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+.entete {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+.sous-titre {
+  margin: 0.35rem 0 0;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+.etiquette {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.mono { font-family: var(--font-mono); }
+.droite { text-align: right; }
+.grille-bento {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+.grille-deux {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+.carte {
+  position: relative;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.15rem 1.25rem;
+  overflow: hidden;
+}
+.carte::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--cyan-glow);
+  box-shadow: 0 0 12px var(--cyan-glow);
+}
+.carte-magenta::before {
+  background: var(--magenta);
+  box-shadow: 0 0 12px var(--magenta);
+}
+.carte-jaune::before {
+  background: var(--yellow);
+  box-shadow: 0 0 12px var(--yellow);
+}
+.carte-vert::before {
+  background: var(--green);
+  box-shadow: 0 0 12px var(--green);
+}
+.valeur-kpi {
+  font-family: var(--font-mono);
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+.detail-kpi {
+  margin-top: 0.25rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  border: 1px solid transparent;
+}
+.badge-alerte {
+  color: var(--magenta);
+  border-color: var(--magenta);
+  background: rgba(236, 72, 153, 0.12);
+}
+.badge-attention {
+  color: var(--yellow);
+  border-color: var(--yellow);
+  background: rgba(234, 179, 8, 0.12);
+}
+.badge-ok {
+  color: var(--green);
+  border-color: var(--green);
+  background: rgba(16, 185, 129, 0.12);
+}
+.section { margin-top: 1.25rem; }
+.svg-histo {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+th, td {
+  padding: 0.7rem 0.65rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+th {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.ligne-top {
+  margin-bottom: 0.85rem;
+}
+.ligne-top:last-child {
+  margin-bottom: 0;
+}
+.ligne-top-entete {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+  margin-bottom: 0.3rem;
+}
+.nom-top {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.compte-top {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+.piste-barre {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--bg-card);
+  overflow: hidden;
+}
+.barre {
+  height: 100%;
+  border-radius: 999px;
+}
+.barre-cyan {
+  background: var(--cyan-glow);
+  box-shadow: 0 0 10px var(--cyan-glow);
+}
+.barre-magenta {
+  background: var(--magenta);
+  box-shadow: 0 0 10px var(--magenta);
+}
+.etat-ok {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-muted);
+}
+.vide {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 0;
+}
+:focus-visible {
+  outline: 2px solid var(--cyan-glow);
+  outline-offset: 2px;
+}
+@media (max-width: 900px) {
+  .grille-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grille-deux { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .grille-bento { grid-template-columns: 1fr; }
+  h1 { font-size: 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body>
+<main class="conteneur">
+  <header class="entete">
+    <div>
+      <span class="etiquette">Analyse défensive de journaux SSH</span>
+      <h1>log-vigie</h1>
+      <p class="sous-titre">
+        Source : exemples/auth.log | Seuil : 5 échecs / 10 min | Généré le 2026-12-22 23:36:29 UTC
+      </p>
+    </div>
+    <span class="badge badge-alerte">1 ALERTE(S) CRITIQUE(S)</span>
+  </header>
+
+  <section class="grille-bento" aria-label="Indicateurs clés">
+    <article class="carte carte-magenta">
+      <span class="etiquette">Échecs SSH</span>
+      <div class="valeur-kpi">244</div>
+      <div class="detail-kpi">4 échec(s) sudo</div>
+    </article>
+    <article class="carte carte-magenta">
+      <span class="etiquette">Alertes détectées</span>
+      <div class="valeur-kpi">7</div>
+      <div class="detail-kpi">1 critique(s), 5 haute(s), 1 moyenne(s)</div>
+    </article>
+    <article class="carte">
+      <span class="etiquette">IP sources distinctes</span>
+      <div class="valeur-kpi">37</div>
+      <div class="detail-kpi">hors réseaux ignorés</div>
+    </article>
+    <article class="carte carte-vert">
+      <span class="etiquette">Connexions réussies</span>
+      <div class="valeur-kpi">88</div>
+      <div class="detail-kpi">sur 336 évènements</div>
+    </article>
+  </section>
+
+  <section class="carte section" aria-label="Histogramme horaire">
+    <span class="etiquette">Répartition horaire (UTC)</span>
+    <h2>Échecs SSH par heure</h2>
+    <svg viewBox="0 0 760 210" role="img" aria-label="Histogramme des échecs SSH par heure" class="svg-histo"><line x1="36" y1="178.0" x2="746" y2="178.0" stroke="rgba(255,255,255,0.08)" stroke-width="1" /><text x="30" y="182.0" text-anchor="end" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">0</text><line x1="36" y1="98.0" x2="746" y2="98.0" stroke="rgba(255,255,255,0.08)" stroke-width="1" /><text x="30" y="102.0" text-anchor="end" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">34</text><line x1="36" y1="18.0" x2="746" y2="18.0" stroke="rgba(255,255,255,0.08)" stroke-width="1" /><text x="30" y="22.0" text-anchor="end" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">68</text><g><title>00h : 2 échec(s)</title><rect x="40.0" y="173.3" width="21.6" height="4.7" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="50.8" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">00h</text><g><title>01h : 1 échec(s)</title><rect x="69.6" y="175.6" width="21.6" height="2.4" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><g><title>02h : 3 échec(s)</title><rect x="99.2" y="170.9" width="21.6" height="7.1" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="110.0" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">02h</text><g><title>03h : 68 échec(s)</title><rect x="128.8" y="18.0" width="21.6" height="160.0" rx="3" fill="#ec4899" fill-opacity="0.95" /></g><g><title>04h : 2 échec(s)</title><rect x="158.3" y="173.3" width="21.6" height="4.7" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="169.1" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">04h</text><g><title>05h : 4 échec(s)</title><rect x="187.9" y="168.6" width="21.6" height="9.4" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><g><title>06h : 2 échec(s)</title><rect x="217.5" y="173.3" width="21.6" height="4.7" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="228.3" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">06h</text><g><title>07h : 51 échec(s)</title><rect x="247.1" y="58.0" width="21.6" height="120.0" rx="3" fill="#ec4899" fill-opacity="0.95" /></g><g><title>08h : 6 échec(s)</title><rect x="276.7" y="163.9" width="21.6" height="14.1" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="287.5" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">08h</text><g><title>09h : 5 échec(s)</title><rect x="306.2" y="166.2" width="21.6" height="11.8" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><g><title>10h : 7 échec(s)</title><rect x="335.8" y="161.5" width="21.6" height="16.5" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="346.6" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">10h</text><g><title>11h : 29 échec(s)</title><rect x="365.4" y="109.8" width="21.6" height="68.2" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><g><title>12h : 4 échec(s)</title><rect x="395.0" y="168.6" width="21.6" height="9.4" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="405.8" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">12h</text><g><title>13h : 2 échec(s)</title><rect x="424.6" y="173.3" width="21.6" height="4.7" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><g><title>14h : 2 échec(s)</title><rect x="454.2" y="173.3" width="21.6" height="4.7" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="465.0" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">14h</text><g><title>15h : 3 échec(s)</title><rect x="483.8" y="170.9" width="21.6" height="7.1" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><g><title>16h : 4 échec(s)</title><rect x="513.3" y="168.6" width="21.6" height="9.4" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="524.1" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">16h</text><g><title>17h : 8 échec(s)</title><rect x="542.9" y="159.2" width="21.6" height="18.8" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><g><title>18h : 23 échec(s)</title><rect x="572.5" y="123.9" width="21.6" height="54.1" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="583.3" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">18h</text><g><title>19h : 2 échec(s)</title><rect x="602.1" y="173.3" width="21.6" height="4.7" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><g><title>20h : 12 échec(s)</title><rect x="631.7" y="149.8" width="21.6" height="28.2" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="642.5" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">20h</text><g><title>21h : 3 échec(s)</title><rect x="661.2" y="170.9" width="21.6" height="7.1" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><g><title>22h : 1 échec(s)</title><rect x="690.8" y="175.6" width="21.6" height="2.4" rx="3" fill="#06b6d4" fill-opacity="0.95" /></g><text x="701.6" y="200" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="var(--font-mono)">22h</text><g><title>23h : 0 échec(s)</title><rect x="720.4" y="176.0" width="21.6" height="2.0" rx="3" fill="#06b6d4" fill-opacity="0.22" /></g></svg>
+  </section>
+
+  <section class="carte carte-magenta section" aria-label="Tableau des alertes">
+    <span class="etiquette">Détections</span>
+    <h2>Alertes (7)</h2>
+    <div class="table-wrap"><table><thead><tr><th>Gravité</th><th>Alerte</th><th>IP</th><th>Comptes</th><th>Nb</th><th>Période</th><th>Conseil</th></tr></thead><tbody><tr><td><span class="badge badge-alerte">CRITIQUE</span></td><td><strong>Connexion réussie après force brute</strong></td><td class="mono">198.51.100.99</td><td class="mono">deploy</td><td class="mono droite">1</td><td class="mono">2026-12-03 18:07:11 UTC -&gt; 2026-12-03 18:07:11 UTC</td><td>Fermer immédiatement les sessions ouvertes depuis 198.51.100.99, changer le mot de passe du compte compromis et auditer les accès.</td></tr><tr><td><span class="badge badge-alerte">HAUTE</span></td><td><strong>Force brute SSH</strong></td><td class="mono">198.51.100.42</td><td class="mono">admin, root</td><td class="mono droite">64</td><td class="mono">2026-12-03 03:14:01 UTC -&gt; 2026-12-03 03:19:00 UTC</td><td>Bloquer 198.51.100.42 dans le pare-feu ou fail2ban et privilégier l&#x27;authentification par clé SSH.</td></tr><tr><td><span class="badge badge-alerte">HAUTE</span></td><td><strong>Force brute SSH</strong></td><td class="mono">2001:db8:cafe::77</td><td class="mono">root</td><td class="mono droite">45</td><td class="mono">2026-12-03 07:40:00 UTC -&gt; 2026-12-03 07:44:24 UTC</td><td>Bloquer 2001:db8:cafe::77 dans le pare-feu ou fail2ban et privilégier l&#x27;authentification par clé SSH.</td></tr><tr><td><span class="badge badge-alerte">HAUTE</span></td><td><strong>Force brute SSH</strong></td><td class="mono">203.0.113.88</td><td class="mono">alice, backup, bob, claire, david, deploy (+6)</td><td class="mono droite">24</td><td class="mono">2026-12-03 11:20:00 UTC -&gt; 2026-12-03 11:23:28 UTC</td><td>Bloquer 203.0.113.88 dans le pare-feu ou fail2ban et privilégier l&#x27;authentification par clé SSH.</td></tr><tr><td><span class="badge badge-alerte">HAUTE</span></td><td><strong>Pulvérisation de mots de passe SSH</strong></td><td class="mono">203.0.113.88</td><td class="mono">alice, backup, bob, claire, david, deploy (+6)</td><td class="mono droite">24</td><td class="mono">2026-12-03 11:20:00 UTC -&gt; 2026-12-03 11:23:28 UTC</td><td>Restreindre les comptes autorisés (AllowUsers) et bloquer 203.0.113.88 qui teste plusieurs identifiants.</td></tr><tr><td><span class="badge badge-alerte">HAUTE</span></td><td><strong>Force brute SSH</strong></td><td class="mono">198.51.100.99</td><td class="mono">deploy</td><td class="mono droite">18</td><td class="mono">2026-12-03 18:05:00 UTC -&gt; 2026-12-03 18:06:59 UTC</td><td>Bloquer 198.51.100.99 dans le pare-feu ou fail2ban et privilégier l&#x27;authentification par clé SSH.</td></tr><tr><td><span class="badge badge-attention">MOYENNE</span></td><td><strong>Échecs sudo répétés</strong></td><td class="mono">local</td><td class="mono">deploy</td><td class="mono droite">4</td><td class="mono">2026-12-03 18:12:00 UTC -&gt; 2026-12-03 18:13:00 UTC</td><td>Vérifier l&#x27;activité du compte deploy et les droits accordés dans /etc/sudoers.</td></tr></tbody></table></div>
+  </section>
+
+  <section class="grille-deux" aria-label="Classements">
+    <article class="carte carte-magenta">
+      <span class="etiquette">Origines</span>
+      <h2>Top 10 des IP en échec</h2>
+      <div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">198.51.100.42</span><span class="mono compte-top">64</span></div><div class="piste-barre"><div class="barre barre-magenta" style="width: 100.0%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">2001:db8:cafe::77</span><span class="mono compte-top">45</span></div><div class="piste-barre"><div class="barre barre-magenta" style="width: 70.3%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">203.0.113.88</span><span class="mono compte-top">24</span></div><div class="piste-barre"><div class="barre barre-magenta" style="width: 37.5%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">198.51.100.99</span><span class="mono compte-top">18</span></div><div class="piste-barre"><div class="barre barre-magenta" style="width: 28.1%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">192.0.2.10</span><span class="mono compte-top">9</span></div><div class="piste-barre"><div class="barre barre-magenta" style="width: 14.1%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">2001:db8::10</span><span class="mono compte-top">7</span></div><div class="piste-barre"><div class="barre barre-magenta" style="width: 10.9%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">192.0.2.25</span><span class="mono compte-top">6</span></div><div class="piste-barre"><div class="barre barre-magenta" style="width: 9.4%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">203.0.113.28</span><span class="mono compte-top">5</span></div><div class="piste-barre"><div class="barre barre-magenta" style="width: 7.8%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">203.0.113.27</span><span class="mono compte-top">5</span></div><div class="piste-barre"><div class="barre barre-magenta" style="width: 7.8%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">203.0.113.29</span><span class="mono compte-top">5</span></div><div class="piste-barre"><div class="barre barre-magenta" style="width: 7.8%"></div></div></div>
+    </article>
+    <article class="carte">
+      <span class="etiquette">Cibles</span>
+      <h2>Top 10 des comptes visés</h2>
+      <div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">root</span><span class="mono compte-top">104</span></div><div class="piste-barre"><div class="barre barre-cyan" style="width: 100.0%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">deploy</span><span class="mono compte-top">25</span></div><div class="piste-barre"><div class="barre barre-cyan" style="width: 24.0%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">admin</span><span class="mono compte-top">20</span></div><div class="piste-barre"><div class="barre barre-cyan" style="width: 19.2%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">www-data</span><span class="mono compte-top">17</span></div><div class="piste-barre"><div class="barre barre-cyan" style="width: 16.3%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">git</span><span class="mono compte-top">16</span></div><div class="piste-barre"><div class="barre barre-cyan" style="width: 15.4%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">oracle</span><span class="mono compte-top">14</span></div><div class="piste-barre"><div class="barre barre-cyan" style="width: 13.5%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">bob</span><span class="mono compte-top">8</span></div><div class="piste-barre"><div class="barre barre-cyan" style="width: 7.7%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">ubuntu</span><span class="mono compte-top">8</span></div><div class="piste-barre"><div class="barre barre-cyan" style="width: 7.7%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">claire</span><span class="mono compte-top">8</span></div><div class="piste-barre"><div class="barre barre-cyan" style="width: 7.7%"></div></div></div><div class="ligne-top"><div class="ligne-top-entete"><span class="mono nom-top">alice</span><span class="mono compte-top">6</span></div><div class="piste-barre"><div class="barre barre-cyan" style="width: 5.8%"></div></div></div>
+    </article>
+  </section>
+</main>
+</body>
+</html>
