@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-vigie"
+version = "0.1.0"
+description = "Outil en ligne de commande pour analyser un journal SSH Linux et repérer les attaques."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+log-vigie = "log_vigie.__main__:point_entree"
+
+[tool.setuptools.packages.find]
+include = ["log_vigie*"]
